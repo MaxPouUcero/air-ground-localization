@@ -530,7 +530,7 @@ if runPart6
             plot(t,sigma_LKF ,'b','LineWidth' ,1.2);
             plot(t,sigma_EKF ,'r--','LineWidth' ,1.2);
             xlabel('Time(s)');
-            ylabel('2\sigma','Interpreter','latex')
+            ylabel('$2\sigma$','Interpreter','latex')
             if i==1
                 sgtitle('LKF vs. EKF Performance: State Estimate and 2\sigma Uncertainty');
             end
