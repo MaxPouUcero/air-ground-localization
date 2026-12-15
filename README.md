@@ -18,8 +18,4 @@ Keep Qtrue.csv, Rtrue.csv and ydata.csv beside the scripts. SimAll clears the wo
 - simulateTruth.m, odeFun.m, measurement.m, H_fun.m and wrapAngle.m implement the simulation and observation helpers.
 - Part6.m processes the same measurement log with both filters. The log has no ground truth, so the resulting plots show disagreement between estimates, not absolute errors.
 
-## Source and plotting notes
 
-The 12 MATLAB files were reconstructed from the report appendix. Repairs include joining wrapped PDF lines, restoring MATLAB punctuation, fixing script calls and closing a missing block. The recovered files passed static linting. They have not been rerun in MATLAB.
-
-The original comparison plot in SimAll.m defines sigma_LKF and sigma_EKF as twice the standard deviation, then doubles those arrays again for the shaded regions. The lower curves show 2σ. The shaded half-width is 4σ. This repository preserves the appendix calculation.
